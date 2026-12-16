@@ -1,4 +1,4 @@
-# Briareus
+# Briareus - Bait-guided Read Identification and Assembly for REcovery of Uncharacterized Sequences): a protein-guided tool for gene recovery from taxonomically underrepresented sequencing datasets
 
 **Mining target genes from raw NCBI SRA sequencing data via tBLASTn, and reference-guided assembly.**
 
