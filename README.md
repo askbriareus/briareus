@@ -5,8 +5,8 @@
 Briareus is a bioinformatics pipeline for mining target-gene sequences (e.g., *ACE2*, *VP35*, *ANPEP*, *DPP4*) directly from raw sequencing data deposited in the NCBI Sequence Read Archive (SRA), using known homologous proteins ("baits") as search queries via tBLASTn. The pipeline recovers and assembles the sequences even when the gene was never deposited in GenBank for that taxon — making it especially useful for taxonomically underrepresented groups.
 
 A full, detailed user manual (objective / input / output / exact commands / parameters for every script) is available in this repository:
-- [`Manual_Briareus_EN.docx`](./Manual_Briareus_EN.docx) (English)
-- [`Manual_Briareus_PT.docx`](./Manual_Briareus_PT.docx) (Português)
+- [`Manual_Briareus_EN.docx`](./Manual_Briareus_EN.pdf) (English)
+- [`Manual_Briareus_PT.docx`](./Manual_Briareus_PT.pdf) (Português)
 
 This README is a quick-start summary; see the manual for complete parameter references.
 
